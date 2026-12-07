@@ -6,7 +6,7 @@ guardrails around AI agents so their work can be checked.
 
 ## Projects
 
-### [Case Copilot](case-copilot.md)
+### [Case Copilot (Lumen)](case-copilot.md)
 A Chrome extension that runs CRM case handling end to end (notes, replies, customer
 email, field macros, closure) through the platform's client and Web APIs, with safety
 guards before every write and a jsdom test suite (108 checks in the end-to-end macro suite alone).

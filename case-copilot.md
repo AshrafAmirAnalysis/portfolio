@@ -1,4 +1,4 @@
-# Case Copilot: a browser assistant for CRM case handling
+# Case Copilot (Lumen): a browser assistant for CRM case handling
 
 **Chrome extension (Manifest V3) · JavaScript · Dynamics 365 Client & Web API · jsdom test harness**
 
