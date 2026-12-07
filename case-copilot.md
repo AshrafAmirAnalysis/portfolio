@@ -10,7 +10,7 @@ multi-stage closing process. It was slow and repetitive, and the manual steps ca
 
 ## My role
 Self-initiated and built solo while working as an investigator. I designed the
-product, wrote the specs and shipped 40+ versions based on feedback from daily use.
+product, wrote the specs and shipped 93 releases in nine weeks based on feedback from daily use.
 Built with AI-assisted development (Claude Code): I set the design, requirements and
 safety rules, then reviewed, tested and verified every release in live use.
 
@@ -44,8 +44,8 @@ safety rules, then reviewed, tested and verified every release in live use.
   editor stalled when the page held keyboard focus. I fixed each one, with timing traces
   built into the user-facing messages.
 - **Tested without a sandbox.** No test environment existed, so I built a mock of the
-  CRM's client API and a jsdom test harness: 350+ automated checks across flows,
-  pickers, email composition and end-to-end macro replay.
+  CRM's client API and a jsdom test harness covering flows,
+  pickers, email composition and end-to-end macro replay (108 checks in the end-to-end macro suite alone).
 - **Privacy by design.** History stays in the local browser profile with a retention
   limit. Text is masked and reviewed before it reaches any LLM.
 

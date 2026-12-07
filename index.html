@@ -465,8 +465,8 @@
 
       <div class="hero-stats">
         <div class="stat-item">
-          <h4>350+</h4>
-          <p>Automated integration tests</p>
+          <h4>108</h4>
+          <p>End-to-end macro suite checks</p>
         </div>
         <div class="stat-item">
           <h4>~16s</h4>
@@ -502,7 +502,7 @@
               <span class="badge highlight">Dynamics 365 Client & Web API</span>
               <span class="badge">JavaScript</span>
               <span class="badge">jsdom test harness</span>
-              <span class="badge">350+ Tests</span>
+              <span class="badge">108 E2E Macro Checks</span>
             </div>
 
             <div class="project-body">
@@ -510,7 +510,7 @@
                 <strong>The Problem:</strong> Investigators on a trust & safety team handled each case through dozens of manual steps in a CRM: reading the case, writing an L1 summary, picking reply templates, composing customer emails, filling category fields, and walking the case through a multi-stage closing process. It was slow, repetitive, and prone to manual error.
               </p>
               <p>
-                <strong>My Role:</strong> Self-initiated and built solo while working as an investigator. Designed the product, authored specs, and shipped 40+ releases based on daily operational feedback with AI-assisted pair programming.
+                <strong>My Role:</strong> Self-initiated and built solo while working as an investigator. Designed the product, authored specs, and shipped 93 releases in nine weeks based on daily operational feedback with AI-assisted pair programming.
               </p>
 
               <div class="spec-block">
@@ -529,7 +529,7 @@
                   <li><strong>DOM-Free Writes:</strong> Rebuilt from early fragile UI clicking onto Dynamics 365 client-side form APIs and REST Web APIs; DOM is used only for reading.</li>
                   <li><strong>Pre-Write Identity Guards:</strong> Verifies open record ID matches target state before any write executes. SLA, timer, and datetime fields are permanently denylisted.</li>
                   <li><strong>Root-causing flaky vendor scripts:</strong> Diagnosed a 90% failure rate in auto-composing emails down to timing, programmatic editor handling, and keyboard focus stalls.</li>
-                  <li><strong>Testing without a sandbox:</strong> Built a 350+ test jsdom mock suite covering pickers, flows, and end-to-end replay without needing a dedicated test environment.</li>
+                  <li><strong>Testing without a sandbox:</strong> Built a jsdom mock suite against a mocked CRM covering macros, email fill, finish, bulk mode and pickers (108 checks in the end-to-end macro suite alone) without needing a dedicated test environment.</li>
                 </ul>
               </div>
 
@@ -674,7 +674,7 @@
         </div>
 
         <div class="bullet-item" id="b1">
-          • Built a Chrome extension that automates CRM case handling end to end (notes, replies, customer email, field macros, closure) through the Dynamics 365 client and Web APIs. It is used daily in live trust & safety operations and covered by 350+ automated tests.
+          • Built a Chrome extension that automates CRM case handling end to end (notes, replies, customer email, field macros, closure) through the Dynamics 365 client and Web APIs. It is used daily in live trust & safety operations and covered by a jsdom test suite (108 checks in the end-to-end macro suite alone).
         </div>
         <div class="bullet-item" id="b2">
           • Designed a least-privilege web interface for an AI investigation agent: per-turn tool allowlists, read-only data access, human approval before any document is written, and a live audit trail of every query.
